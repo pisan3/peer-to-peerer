@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: com.peertopeer.scanner.controller.ScanControllerIntegrationTest
--------------------------------------------------------------------------------
-Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 29.10 s -- in com.peertopeer.scanner.controller.ScanControllerIntegrationTest

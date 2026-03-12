@@ -1,0 +1,8 @@
+/home/vboxuser/peer-to-peerer/src/test/java/com/peertopeer/scanner/PeerToPeererApplicationTest.java
+/home/vboxuser/peer-to-peerer/src/test/java/com/peertopeer/scanner/controller/ScanControllerIntegrationTest.java
+/home/vboxuser/peer-to-peerer/src/test/java/com/peertopeer/scanner/controller/WebSocketIntegrationTest.java
+/home/vboxuser/peer-to-peerer/src/test/java/com/peertopeer/scanner/model/DeviceTest.java
+/home/vboxuser/peer-to-peerer/src/test/java/com/peertopeer/scanner/model/RecordsTest.java
+/home/vboxuser/peer-to-peerer/src/test/java/com/peertopeer/scanner/service/NetworkDiscoveryServiceTest.java
+/home/vboxuser/peer-to-peerer/src/test/java/com/peertopeer/scanner/service/PortScannerServiceTest.java
+/home/vboxuser/peer-to-peerer/src/test/java/com/peertopeer/scanner/service/ScanOrchestratorServiceTest.java

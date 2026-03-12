@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l /home/vboxuser/peer-to-peerer/src/main/java/com/peerer/*.java /home/vboxuser/peer-to-peerer/src/main/java/com/peerer/*/*.java /home/vboxuser/peer-to-peerer/src/main/java/com/peerer/*/*/*.java 2>/dev/null | tail -1)",
+      "Bash(find /home/vboxuser/peer-to-peerer/src/main -name \"*.java\" -exec wc -l {} + | tail -1)",
+      "Bash(find /home/vboxuser/peer-to-peerer/src -name \"*.java\" -exec wc -l {} + | tail -1)",
+      "Bash(ls -lh /home/vboxuser/peer-to-peerer/target/*.jar 2>/dev/null)",
+      "Bash(which python3:*)",
+      "Bash(pip3 list:*)",
+      "Bash(java -version 2>&1; mvn -version 2>&1 | head -5)",
+      "Bash(ip route:*)",
+      "Bash(which arp:*)",
+      "Bash(java -version 2>&1)",
+      "Bash(mvn -version 2>&1 | head -5)",
+      "Bash(echo $JAVA_HOME && javac -version 2>&1)",
+      "Bash(sudo apt-get:*)",
+      "Bash(dpkg -l | grep openjdk 2>&1)",
+      "Read(//usr/lib/jvm/**)",
+      "Bash(javac -version 2>&1)",
+      "Bash(timeout 15 mvn spring-boot:run 2>&1 | tail -20)",
+      "Bash(timeout 15 mvn spring-boot:run 2>&1 | grep -E \"Started|Tomcat|ERROR|Exception\" | head -5)",
+      "Bash(git init:*)"
+    ]
+  }
+}

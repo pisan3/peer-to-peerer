@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: #1a1a2e;
+    color: #eee;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #e94560;
+    letter-spacing: 0.05em;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 0.9rem;
+    margin-top: 0.25rem;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+button {
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background 0.2s, opacity 0.2s;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#startBtn {
+    background: #e94560;
+    color: #fff;
+}
+
+#startBtn:hover:not(:disabled) {
+    background: #d63350;
+}
+
+#stopBtn {
+    background: #444;
+    color: #ccc;
+}
+
+#stopBtn:hover:not(:disabled) {
+    background: #555;
+}
+
+.status-text {
+    color: #888;
+    font-size: 0.85rem;
+}
+
+/* Progress */
+.progress-section {
+    margin-bottom: 1.5rem;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #16213e;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #e94560, #0f3460);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.progress-label {
+    color: #888;
+    font-size: 0.8rem;
+    margin-top: 0.4rem;
+}
+
+/* Device Cards Grid */
+.results {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.device-card {
+    background: #16213e;
+    border-radius: 10px;
+    padding: 1.25rem;
+    border: 1px solid #0f3460;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.device-ip {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #e94560;
+    margin-bottom: 0.5rem;
+}
+
+.device-meta {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 0.75rem;
+    line-height: 1.6;
+}
+
+.device-meta span {
+    display: block;
+}
+
+.meta-label {
+    color: #666;
+}
+
+.ports-label {
+    font-size: 0.75rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.4rem;
+}
+
+.port-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.port-badge {
+    display: inline-block;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.port-badge.open {
+    background: rgba(233, 69, 96, 0.15);
+    color: #e94560;
+    border: 1px solid rgba(233, 69, 96, 0.3);
+}
+
+.no-ports {
+    font-size: 0.8rem;
+    color: #555;
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .results {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+}
